@@ -6,7 +6,6 @@ Applicazione web per cercare ricette tramite API esterna, con possibilità di sa
 
 ![Ricettario screenshot](screenshot.png)
 
-*(sostituisci con uno screenshot reale del progetto)*
 
 ## Funzionalità
 
