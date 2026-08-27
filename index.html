@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricettario</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Work+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">  
+</head>
+<body>
+    <h1>🍲 Ricettario</h1>
+    <form>
+        <input type="text" id="ricerca">
+        <button type="submit">CERCA</button>
+    </form>
+    <button id="mostra-preferiti">I miei preferiti</button>
+    <div id="lista-preferiti"></div>
+    <div id="risultati"></div>
+    <div id="dettaglio"></div>
+    <script src="js/ui.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/favorites.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
